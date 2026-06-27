@@ -4,6 +4,9 @@
 
 GitHub Profile Finder is a responsive web application built using **HTML, CSS, and JavaScript**. It uses the **GitHub REST API** to search for public GitHub users and display their profile information in real time.
 
+##Live Site
+https://lighthearted-kangaroo-a00e11.netlify.app/
+
 ## ✨ Features
 
 * Search GitHub users by username
